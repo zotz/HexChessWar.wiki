@@ -5,3 +5,5 @@ I used to use wikis a lot at one point in the past.
 Let's see if I can figure out a helpful way to use this for this project.
 
 [[possible_engines|Possible Chess Engines to integrate.]]
+
+[[working_notes|Working Notes.]]

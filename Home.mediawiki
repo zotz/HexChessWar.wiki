@@ -7,3 +7,9 @@ Let's see if I can figure out a helpful way to use this for this project.
 [[possible_engines|Possible Chess Engines to integrate.]]
 
 [[working_notes|Working Notes.]]
+
+[[possible_engines|Possible Engines.]]
+
+[[Godot Chess Wars Roadmap|Godot Chess Wars Roadmap.]]
+
+[[Possible Battle Mods|Possible Battle Mods]]
